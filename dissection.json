@@ -1,0 +1,866 @@
+{
+ "gpt-oss": [
+  {
+   "input": "Ġchrysanthemum",
+   "whole_word_shortcut": false,
+   "replay": [
+    {
+     "merge_rank": 22,
+     "lhs": [
+      "a",
+      "n"
+     ],
+     "pieces": [
+      "Ġ",
+      "c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "h",
+      "e",
+      "m",
+      "u",
+      "m"
+     ]
+    },
+    {
+     "merge_rank": 26,
+     "lhs": [
+      "h",
+      "e"
+     ],
+     "pieces": [
+      "Ġ",
+      "c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m"
+     ]
+    },
+    {
+     "merge_rank": 27,
+     "lhs": [
+      "Ġ",
+      "c"
+     ],
+     "pieces": [
+      "Ġc",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m"
+     ]
+    },
+    {
+     "merge_rank": 184,
+     "lhs": [
+      "u",
+      "m"
+     ],
+     "pieces": [
+      "Ġc",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 347,
+     "lhs": [
+      "an",
+      "t"
+     ],
+     "pieces": [
+      "Ġc",
+      "h",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 454,
+     "lhs": [
+      "Ġc",
+      "h"
+     ],
+     "pieces": [
+      "Ġch",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 1501,
+     "lhs": [
+      "r",
+      "y"
+     ],
+     "pieces": [
+      "Ġch",
+      "ry",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 15372,
+     "lhs": [
+      "he",
+      "m"
+     ],
+     "pieces": [
+      "Ġch",
+      "ry",
+      "s",
+      "ant",
+      "hem",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 89030,
+     "lhs": [
+      "ry",
+      "s"
+     ],
+     "pieces": [
+      "Ġch",
+      "rys",
+      "ant",
+      "hem",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 257478,
+     "lhs": [
+      "ant",
+      "hem"
+     ],
+     "pieces": [
+      "Ġch",
+      "rys",
+      "anthem",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 282591,
+     "lhs": [
+      "Ġch",
+      "rys"
+     ],
+     "pieces": [
+      "Ġchrys",
+      "anthem",
+      "um"
+     ]
+    }
+   ]
+  },
+  {
+   "input": "Ġchrysanthemums",
+   "whole_word_shortcut": true,
+   "replay": [
+    {
+     "merge_rank": 22,
+     "lhs": [
+      "a",
+      "n"
+     ],
+     "pieces": [
+      "Ġ",
+      "c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "h",
+      "e",
+      "m",
+      "u",
+      "m",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 26,
+     "lhs": [
+      "h",
+      "e"
+     ],
+     "pieces": [
+      "Ġ",
+      "c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 27,
+     "lhs": [
+      "Ġ",
+      "c"
+     ],
+     "pieces": [
+      "Ġc",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 184,
+     "lhs": [
+      "u",
+      "m"
+     ],
+     "pieces": [
+      "Ġc",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 347,
+     "lhs": [
+      "an",
+      "t"
+     ],
+     "pieces": [
+      "Ġc",
+      "h",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 454,
+     "lhs": [
+      "Ġc",
+      "h"
+     ],
+     "pieces": [
+      "Ġch",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 1501,
+     "lhs": [
+      "r",
+      "y"
+     ],
+     "pieces": [
+      "Ġch",
+      "ry",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 13599,
+     "lhs": [
+      "um",
+      "s"
+     ],
+     "pieces": [
+      "Ġch",
+      "ry",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 15372,
+     "lhs": [
+      "he",
+      "m"
+     ],
+     "pieces": [
+      "Ġch",
+      "ry",
+      "s",
+      "ant",
+      "hem",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 89030,
+     "lhs": [
+      "ry",
+      "s"
+     ],
+     "pieces": [
+      "Ġch",
+      "rys",
+      "ant",
+      "hem",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 257478,
+     "lhs": [
+      "ant",
+      "hem"
+     ],
+     "pieces": [
+      "Ġch",
+      "rys",
+      "anthem",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 282591,
+     "lhs": [
+      "Ġch",
+      "rys"
+     ],
+     "pieces": [
+      "Ġchrys",
+      "anthem",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 308527,
+     "lhs": [
+      "anthem",
+      "ums"
+     ],
+     "pieces": [
+      "Ġchrys",
+      "anthemums"
+     ]
+    },
+    {
+     "merge_rank": 346825,
+     "lhs": [
+      "Ġchrys",
+      "anthemums"
+     ],
+     "pieces": [
+      "Ġchrysanthemums"
+     ]
+    }
+   ]
+  }
+ ],
+ "gemma3": [
+  {
+   "input": "▁chrysanthemum",
+   "whole_word_shortcut": false,
+   "replay": [
+    {
+     "merge_rank": 1400,
+     "lhs": [
+      "h",
+      "e"
+     ],
+     "pieces": [
+      "▁",
+      "c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "a",
+      "n",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m"
+     ]
+    },
+    {
+     "merge_rank": 1406,
+     "lhs": [
+      "▁",
+      "c"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "a",
+      "n",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m"
+     ]
+    },
+    {
+     "merge_rank": 1411,
+     "lhs": [
+      "a",
+      "n"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m"
+     ]
+    },
+    {
+     "merge_rank": 1525,
+     "lhs": [
+      "u",
+      "m"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 1593,
+     "lhs": [
+      "an",
+      "t"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 1660,
+     "lhs": [
+      "▁c",
+      "h"
+     ],
+     "pieces": [
+      "▁ch",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 1936,
+     "lhs": [
+      "r",
+      "y"
+     ],
+     "pieces": [
+      "▁ch",
+      "ry",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 33811,
+     "lhs": [
+      "he",
+      "m"
+     ],
+     "pieces": [
+      "▁ch",
+      "ry",
+      "s",
+      "ant",
+      "hem",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 94493,
+     "lhs": [
+      "ry",
+      "s"
+     ],
+     "pieces": [
+      "▁ch",
+      "rys",
+      "ant",
+      "hem",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 243667,
+     "lhs": [
+      "ant",
+      "hem"
+     ],
+     "pieces": [
+      "▁ch",
+      "rys",
+      "anthem",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 276968,
+     "lhs": [
+      "▁ch",
+      "rys"
+     ],
+     "pieces": [
+      "▁chrys",
+      "anthem",
+      "um"
+     ]
+    },
+    {
+     "merge_rank": 300321,
+     "lhs": [
+      "anthem",
+      "um"
+     ],
+     "pieces": [
+      "▁chrys",
+      "anthemum"
+     ]
+    },
+    {
+     "merge_rank": 507037,
+     "lhs": [
+      "▁chrys",
+      "anthemum"
+     ],
+     "pieces": [
+      "▁chrysanthemum"
+     ]
+    }
+   ]
+  },
+  {
+   "input": "▁chrysanthemums",
+   "whole_word_shortcut": false,
+   "replay": [
+    {
+     "merge_rank": 1400,
+     "lhs": [
+      "h",
+      "e"
+     ],
+     "pieces": [
+      "▁",
+      "c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "a",
+      "n",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 1406,
+     "lhs": [
+      "▁",
+      "c"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "a",
+      "n",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 1411,
+     "lhs": [
+      "a",
+      "n"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "u",
+      "m",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 1525,
+     "lhs": [
+      "u",
+      "m"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "an",
+      "t",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 1593,
+     "lhs": [
+      "an",
+      "t"
+     ],
+     "pieces": [
+      "▁c",
+      "h",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 1660,
+     "lhs": [
+      "▁c",
+      "h"
+     ],
+     "pieces": [
+      "▁ch",
+      "r",
+      "y",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 1936,
+     "lhs": [
+      "r",
+      "y"
+     ],
+     "pieces": [
+      "▁ch",
+      "ry",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "um",
+      "s"
+     ]
+    },
+    {
+     "merge_rank": 23974,
+     "lhs": [
+      "um",
+      "s"
+     ],
+     "pieces": [
+      "▁ch",
+      "ry",
+      "s",
+      "ant",
+      "he",
+      "m",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 33811,
+     "lhs": [
+      "he",
+      "m"
+     ],
+     "pieces": [
+      "▁ch",
+      "ry",
+      "s",
+      "ant",
+      "hem",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 94493,
+     "lhs": [
+      "ry",
+      "s"
+     ],
+     "pieces": [
+      "▁ch",
+      "rys",
+      "ant",
+      "hem",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 243667,
+     "lhs": [
+      "ant",
+      "hem"
+     ],
+     "pieces": [
+      "▁ch",
+      "rys",
+      "anthem",
+      "ums"
+     ]
+    },
+    {
+     "merge_rank": 276968,
+     "lhs": [
+      "▁ch",
+      "rys"
+     ],
+     "pieces": [
+      "▁chrys",
+      "anthem",
+      "ums"
+     ]
+    }
+   ]
+  }
+ ]
+}

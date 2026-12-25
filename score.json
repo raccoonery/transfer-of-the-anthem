@@ -1,0 +1,150 @@
+{
+ "pulse_seconds": 0.295,
+ "pickup_seconds": 0.31,
+ "events": [
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "chrys",
+   "midi": 57,
+   "pulse": 0,
+   "duration": 5
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "anthem",
+   "midi": 69,
+   "pulse": 5,
+   "duration": 1.25
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "anthem",
+   "midi": 71,
+   "pulse": 6.25,
+   "duration": 0.5
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "anthem",
+   "midi": 69,
+   "pulse": 6.75,
+   "duration": 1.25
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "anthem",
+   "midi": 65,
+   "pulse": 8.0,
+   "duration": 0.95
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "anthem",
+   "midi": 64,
+   "pulse": 8.95,
+   "duration": 0.55
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "anthem",
+   "midi": 62,
+   "pulse": 9.5,
+   "duration": 1.5
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gpt-oss",
+   "token": "um",
+   "midi": 53,
+   "pulse": 11,
+   "duration": 2
+  },
+  {
+   "word": "chrysanthemum",
+   "voice": "gemma3",
+   "token": "chrysanthemum",
+   "midi": 50,
+   "pulse": 0,
+   "duration": 13
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gpt-oss",
+   "token": "chrysanthemums",
+   "midi": 50,
+   "pulse": 0,
+   "duration": 14
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "chrys",
+   "midi": 57,
+   "pulse": 0,
+   "duration": 5
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "anthem",
+   "midi": 69,
+   "pulse": 5,
+   "duration": 1.25
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "anthem",
+   "midi": 71,
+   "pulse": 6.25,
+   "duration": 0.5
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "anthem",
+   "midi": 69,
+   "pulse": 6.75,
+   "duration": 1.25
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "anthem",
+   "midi": 65,
+   "pulse": 8.0,
+   "duration": 0.95
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "anthem",
+   "midi": 64,
+   "pulse": 8.95,
+   "duration": 0.55
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "anthem",
+   "midi": 62,
+   "pulse": 9.5,
+   "duration": 1.5
+  },
+  {
+   "word": "chrysanthemums",
+   "voice": "gemma3",
+   "token": "ums",
+   "midi": 62,
+   "pulse": 11,
+   "duration": 3
+  }
+ ]
+}
